@@ -99,6 +99,15 @@
     "created": "2026-09-30T21:43"
   },
   {
+    "id_exam": "ls12_khang_chien_chong_my_121cau",
+    "name_exam": "LỊCH SỬ 12 - KHÁNG CHIẾN CHỐNG MỸ 1954-1975 (121 CÂU)",
+    "name_subject": "Lịch sử",
+    "class_exam": 12,
+    "duration": 60,
+    "updated": "2026-12-16",
+    "created": "2026-12-16"
+  },
+  {
     "id_exam": "otsinhgki12",
     "name_exam": "ÔN TẬP SINH GKI 12",
     "name_subject": "Sinh",

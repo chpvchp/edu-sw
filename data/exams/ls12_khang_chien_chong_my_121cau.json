@@ -1,0 +1,3885 @@
+{
+  "id_exam": "ls12_khang_chien_chong_my_121cau",
+  "id_subject": "su",
+  "name_exam": "LỊCH SỬ 12 - KHÁNG CHIẾN CHỐNG MỸ 1954-1975 (121 CÂU)",
+  "name_subject": "Lịch sử",
+  "class_exam": 12,
+  "duration": 60,
+  "updated": "2026-12-16",
+  "created": "2026-12-16",
+  "source": "/documents/md/ls12_khang_chien_chong_my_121cau.md",
+  "questions": [
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q1",
+      "order": 1,
+      "question": "Một trong những âm mưu của Mĩ trong thời kì 1954-1975 là biến miền Nam Việt Nam thành",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q1-a",
+          "answer": "Thị trường xuất khẩu duy nhất của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q1-b",
+          "answer": "đồng minh duy nhất của Mĩ ở Đông Dương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q1-c",
+          "answer": "thuộc địa kiêu mới và căn cứ quân sự cùa Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q1-d",
+          "answer": "căn cứ quân sự duy nhất của Mĩ ở Việt Nam."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q1-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q2",
+      "order": 2,
+      "question": "Nhiệm vụ của cách mạng miền Nam trong giai đoạn 1954-1975 là gì?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q2-a",
+          "answer": "Hoàn thành cải cách ruộng đất, hàn gắn vết thương chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q2-b",
+          "answer": "Xây dựng chủ nghĩa xã hội, chống chiến tranh đơn phương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q2-c",
+          "answer": "Khôi phục kinh tế, cải tạo quan hệ xã hội."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q2-d",
+          "answer": "Tiếp tục cách mạng dân tộc dân chủ nhân dân."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q2-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q3",
+      "order": 3,
+      "question": "Nội dung nào sau đây không phản ánh đúng tình hình Việt Nam trong thời kì 1954-1975?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q3-a",
+          "answer": "Đất nước tạm thời bị chia cắt làm hai miền."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q3-b",
+          "answer": "Miền Bắc đã được giải phóng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q3-c",
+          "answer": "Miền Nam chưa được giải phóng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q3-d",
+          "answer": "Cả nước đi lên chủ nghĩa xã hội."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q3-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q4",
+      "order": 4,
+      "question": "Nội dung nào sau đây không thuộc bối cảnh lịch sử của cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam (1954-1975)?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q4-a",
+          "answer": "Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q4-b",
+          "answer": "Chủ nghĩa xã hội ở Liên Xô ngày càng lớn mạnh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q4-c",
+          "answer": "Đế quốc Mỹ thực hiện Chiến lược toàn cầu."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q4-d",
+          "answer": "Phong trào giải phóng dân tộc phát triển mạnh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q4-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q5",
+      "order": 5,
+      "question": "Hai cuộc kháng chiến của nhân dân Việt Nam chống thực dân Pháp và đế quốc Mỹ xâm lược (1945-1975) đều được phát động trong điều kiện quốc tế nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q5-a",
+          "answer": "Có sự ủng hộ của phe xã hội chủ nghĩa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q5-b",
+          "answer": "Chiến tranh thế giới thứ hai đang đến hồi kết."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q5-c",
+          "answer": "Quan hệ quốc tế đang có diễn biến phức tạp."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q5-d",
+          "answer": "Xu thế toàn cầu hóa đã xuất hiện ở châu Âu."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q5-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q6",
+      "order": 6,
+      "question": "Đặc điểm nổi bật nhất của Việt Nam sau khi Hiệp định Giơnevơ năm 1954 về Đông Dương được kí kết là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q6-a",
+          "answer": "Pháp rút khỏi miền Bắc, miền Bắc nước ta hoàn toàn giải phóng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q6-b",
+          "answer": "đất nước tạm thời bị chia cắt làm 2 miền với 2 chế độ chính trị khác nhau."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q6-c",
+          "answer": "Pháp chấm dứt chiến tranh xâm lược Đông Dương, rút hết quân về nước."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q6-d",
+          "answer": "Ngô Đình Diệm lên nắm quyền, Mĩ âm mưu chia cắt lâu dài Việt Nam."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q6-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q7",
+      "order": 7,
+      "question": "Đặc điểm lớn nhất của cách mạng Việt Nam thời kỳ 1954-1975 là một Đảng lãnh đạo",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q7-a",
+          "answer": "cả nước thực hiện cuộc cách mạng tư sản dân quyền."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q7-b",
+          "answer": "cả nước thực hiện cuộc cách mạng xã hội chủ nghĩa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q7-c",
+          "answer": "đồng thời hai nhiệm vụ chiến lược cách mạng ở hai miền đất nước."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q7-d",
+          "answer": "cả nước khôi phục kinh tế, hàn gắn vết thương chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q7-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q8",
+      "order": 8,
+      "question": "Nội dung nào sau đây không phải là bối cảnh diễn ra cuộc kháng chiến chống Mỹ, cứu nước (1954-1975) của nhân dân Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q8-a",
+          "answer": "Chiến tranh lạnh và cục diện đối đầu Đông-Tây đang diễn ra."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q8-b",
+          "answer": "Cuộc Tổng tuyển cử tự do mới chỉ thực hiện được ở miền Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q8-c",
+          "answer": "Pháp và Mỹ không thi hành đúng điều khoản Hiệp định Giơ-ne-vơ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q8-d",
+          "answer": "Đất nước tạm thời bị chia cắt thành hai miền theo Hiệp định Giơ-ne-vơ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q8-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q9",
+      "order": 9,
+      "question": "Hai cuộc kháng chiến của nhân dân Việt Nam chống thực dân Pháp và đế quốc Mỹ xâm lược (1945-1975) đều được phát động trong điều kiện quốc tế như thế nào?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q9-a",
+          "answer": "Có sự đồng thuận của phe xã hội chủ nghĩa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q9-b",
+          "answer": "Cục diện hai cực, hai phe bao trùm thế giới."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q9-c",
+          "answer": "Được sự nhất trí của Liên Xô và Trung Quốc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q9-d",
+          "answer": "Đang có sự hòa hoãn giữa các cường quốc."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q9-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q10",
+      "order": 10,
+      "question": "Vị trí của cách mạng miền Nam đối với sự nghiệp cách mạng cả nước trong giai đoạn 1954-1975 là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q10-a",
+          "answer": "tiền tuyến."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q10-b",
+          "answer": "hậu phương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q10-c",
+          "answer": "vùng đệm."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q10-d",
+          "answer": "vùng tập kết."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q10-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q11",
+      "order": 11,
+      "question": "Nhiệm vụ trọng tâm của công cuộc xây dựng và phát triển kinh tế-xã hội ở miền Bắc Việt Nam (1958-1960) là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q11-a",
+          "answer": "Phát triển thành phần kinh tế quốc doanh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q11-b",
+          "answer": "Phát triển thành phần kinh tế tư nhân."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q11-c",
+          "answer": "Phát triển thành phần kinh tế hợp tác xã."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q11-d",
+          "answer": "Phát triển thành phần kinh tế có vốn nước ngoài."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q11-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q12",
+      "order": 12,
+      "question": "Căn cứ vào hoàn cảnh thực tế ở miền Bắc sau năm 1954 và yêu cầu về quyền lợi kinh tế, chính trị của nông dân, Đảng và Chính phủ nước Việt Nam Dân chủ Cộng hòa quyết định",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q12-a",
+          "answer": "cải tạo quan hệ sản xuất, phát triển kinh tế-xã hội."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q12-b",
+          "answer": "đẩy mạnh phát động quần chúng thực hiện cải cách ruộng đất."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q12-c",
+          "answer": "xây dựng chủ nghĩa xã hội, ưu tiên phát triển công nghiệp nặng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q12-d",
+          "answer": "khôi phục kinh tế, hàn gắn vết thương chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q12-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q13",
+      "order": 13,
+      "question": "Hội nghị 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (tháng 1/1959) được triệu tập trong bối cảnh",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q13-a",
+          "answer": "tương quan lực lượng ở miền Nam thay đổi có lợi cho cách mạng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q13-b",
+          "answer": "Mỹ và chính quyền Sài Gòn tăng cường khủng bố phong trào cách mạng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q13-c",
+          "answer": "quân đội Mỹ trực tiếp tham chiến tại chiến trường miền Nam Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q13-d",
+          "answer": "các nước xã hội chủ nghĩa ủng hộ Việt Nam đấu tranh thống nhất đất nước."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q13-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q14",
+      "order": 14,
+      "question": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (tháng 1/1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng đánh đổ chính quyền Mỹ-Diệm vì",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q14-a",
+          "answer": "phương pháp đấu tranh hòa bình không còn phù hợp."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q14-b",
+          "answer": "quân Giải phóng miền Nam đã được thành lập."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q14-c",
+          "answer": "Mĩ thay đổi chiến lược chiến tranh ở miền Nam Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q14-d",
+          "answer": "mọi xung đột chỉ có thể được giải quyết bằng vũ lực."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q14-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q15",
+      "order": 15,
+      "question": "Hội nghị Ban Chấp hành Trung ương Đảng Lao Động Việt Nam lần thứ 15 (1-1959) có quyết định quan trọng nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q15-a",
+          "answer": "Đấu tranh chính trị kết hợp đấu tranh vũ trang để giành chính quyền."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q15-b",
+          "answer": "Tiếp tục đấu tranh chính trị yêu cầu Mỹ thi hành Hiệp định Giơ-ne-vơ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q15-c",
+          "answer": "Đấu tranh chính trị chuẩn bị tổ chức tổng tuyển cử thống nhất đất nước."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q15-d",
+          "answer": "Chỉ sử dụng bạo lực cách mạng đánh đổ chính quyền Mỹ-Diệm."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q15-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q16",
+      "order": 16,
+      "question": "Phong trào “Đồng khởi” (1959-1960) ở miền Nam Việt Nam đã dẫn tới sự ra đời của mặt trận nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q16-a",
+          "answer": "Mặt trận Việt Nam độc lập đồng minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q16-b",
+          "answer": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q16-c",
+          "answer": "Mặt trận Dân chủ Đông Dương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q16-d",
+          "answer": "Mặt trận Tổ quốc Việt Nam."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q16-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q17",
+      "order": 17,
+      "question": "Phong trào “Đồng khởi” (1959-1960) ở miền Nam Việt Nam có ý nghĩa nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q17-a",
+          "answer": "Giáng một đòn nặng nề vào chính sách thực dân mới của Mỹ ở miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q17-b",
+          "answer": "Tiếp tục giữ vững và phát huy thế chủ động tiến công của cách mạng miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q17-c",
+          "answer": "Bắt đầu chuyển cuộc kháng chiến chống Mỹ sang giai đoạn “vừa đánh vừa đàm”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q17-d",
+          "answer": "Buộc Mĩ phải tuyên bố “Mĩ hóa” trở lại."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q17-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q18",
+      "order": 18,
+      "question": "Ý nghĩa lịch sử của phong trào Đồng khởi ở miền Nam Việt Nam 1959-1960?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q18-a",
+          "answer": "Đánh dấu bước phát triển của cách mạng miền Nam, làm thất bại chủ nghĩa thực dân mới của Mỹ ở miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q18-b",
+          "answer": "Làm lung lay toàn bộ hệ thống chính quyền Sài Gòn, mở đường cho sự phát triển của cách mạng miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q18-c",
+          "answer": "Là thắng lợi có ý nghĩa chiến lược đầu tiên mở đường cho sự phát triển của chiến tranh cách mạng miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q18-d",
+          "answer": "Đánh dấu bước phát triển nhảy vọt của cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q18-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q19",
+      "order": 19,
+      "question": "Phong trào “Đồng Khởi” (1959-1960) ở miền Nam Việt Nam không",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q19-a",
+          "answer": "giáng một đòn mạnh vào chính sách thực dân mới của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q19-b",
+          "answer": "làm phá sản chiến lược “Chiến tranh đặc biệt” của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q19-c",
+          "answer": "dẫn đến sự ra đời của Mặt trận Dân tộc giải phóng miền Nam Việt Nam (20-12-1960)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q19-d",
+          "answer": "đưa cách mạng miền Nam chuyển từ thế giữ gìn lực lượng sang thế tiến công."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q19-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q20",
+      "order": 20,
+      "question": "Với chiến thắng của phong trào “Đồng khởi”, quân và dân miền Nam đã làm phá sản chiến lược chiến tranh nào của Mỹ?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q20-a",
+          "answer": "“Chiến tranh đặc biệt”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q20-b",
+          "answer": "“Việt Nam hoá chiến tranh”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q20-c",
+          "answer": "“Chiến tranh cục bộ”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q20-d",
+          "answer": "“Chiến tranh đơn phương”."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q20-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q21",
+      "order": 21,
+      "question": "Ở Việt Nam, Cách mạng tháng Tám (1945) và phong trào Đồng khởi (1959-1960) có điểm giống nhau là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q21-a",
+          "answer": "có sự kết hợp giữa lực lượng chính trị và lực lượng vũ trang."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q21-b",
+          "answer": "phát triển từ khởi nghĩa từng phần lên tổng khởi nghĩa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q21-c",
+          "answer": "phát triển từ khởi nghĩa từng phần lên chiến tranh cách mạng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q21-d",
+          "answer": "lực lượng vũ trang đóng vai trò quyết định thắng lợi."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q21-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q22",
+      "order": 22,
+      "question": "Cách mạng miền Nam Việt Nam chuyển từ thế giữ gìn lực lượng sang thế tiến công trong cuộc kháng chiến chống Mĩ cứu nước (1954-1975) gắn liền với thắng lợi của",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q22-a",
+          "answer": "phong trào “Đồng khởi” (1959-1960)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q22-b",
+          "answer": "cuộc Tiến công chiến lược năm 1972."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q22-c",
+          "answer": "cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1968."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q22-d",
+          "answer": "việc ký kết Hiệp định Pari (1973)."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q22-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q23",
+      "order": 23,
+      "question": "Đại hội nào của Đảng Lao động Việt Nam được xác định là “Đại hội xây dựng Chủ nghĩa xã hội ở miền Bắc và đấu tranh hòa bình thống nhất nước nhà”?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q23-a",
+          "answer": "Đại hội lần thứ I (1935)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q23-b",
+          "answer": "Đại hội lần thứ II (1951)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q23-c",
+          "answer": "Đại hội lần thứ III (1960)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q23-d",
+          "answer": "Đại hội lần thứ VI (1986)."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q23-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q24",
+      "order": 24,
+      "question": "Đại hội đại biểu toàn quốc lần thứ III của Đảng Lao động Việt Nam (9-1960) diễn ra trong bối cảnh lịch sử",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q24-a",
+          "answer": "cách mạng hai miền Nam-Bắc có những bước tiến quan trọng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q24-b",
+          "answer": "quân dân miền Nam vừa đánh bại Chiến tranh cục bộ của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q24-c",
+          "answer": "cách mạng cả nước đã hoàn thành cải cách ruộng đất."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q24-d",
+          "answer": "cuộc kháng chiến chống Mĩ giành thắng lợi hoàn toàn."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q24-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q25",
+      "order": 25,
+      "question": "Trong Đại hội lần thứ III của Đảng Lao động Việt Nam (9-1960) đã xác định Miền Bắc có vai trò như thế nào đối với cách mạng cả nước?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q25-a",
+          "answer": "Quyết định trực tiếp."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q25-b",
+          "answer": "Quyết định nhất."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q25-c",
+          "answer": "Quan trọng nhất."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q25-d",
+          "answer": "Cơ bản nhất."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q25-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q26",
+      "order": 26,
+      "question": "Hình thức đấu tranh chủ yếu của nhân dân miền Nam những ngày đầu sau Hiệp định Giơnevơ (1954-1956) là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q26-a",
+          "answer": "đấu tranh vũ trang."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q26-b",
+          "answer": "đấu tranh chính trị."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q26-c",
+          "answer": "khởi nghĩa giành quyền làm chủ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q26-d",
+          "answer": "bạo lực cách mạng."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q26-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q27",
+      "order": 27,
+      "question": "Âm mưu cơ bản của Mĩ trong chiến lược “Chiến tranh đặc biệt” ở miền Nam Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q27-a",
+          "answer": "dồn dân, lập ấp chiến lược."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q27-b",
+          "answer": "tiến hành chính sách “tố cộng”, “diệt cộng”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q27-c",
+          "answer": "dùng người Việt đánh người Việt."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q27-d",
+          "answer": "dùng người Đông Dương đánh người Đông Dương."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q27-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q28",
+      "order": 28,
+      "question": "“Xương sống, quốc sách” trong chiến lược “Chiến tranh đặc biệt” của Mĩ thực hiện ở miền Nam Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q28-a",
+          "answer": "đô thị."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q28-b",
+          "answer": "quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q28-c",
+          "answer": "ấp chiến lược."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q28-d",
+          "answer": "vũ khí Mĩ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q28-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q29",
+      "order": 29,
+      "question": "Chiến thắng quân sự nào dưới đây của ta làm phá sản về cơ bản “Chiến tranh đặc biệt” của Mĩ?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q29-a",
+          "answer": "Chiến thắng Điện Biên Phủ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q29-b",
+          "answer": "Chiến thắng Bình Giã."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q29-c",
+          "answer": "Chiến thắng Biên giới."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q29-d",
+          "answer": "Chiến thắng Việt Bắc."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q29-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q30",
+      "order": 30,
+      "question": "Chiến thắng quân sự nào sau đây của quân dân miền Nam Việt Nam mở ra khả năng đánh bại chiến lược Chiến tranh đặc biệt (1961-1965) của đế quốc Mĩ?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q30-a",
+          "answer": "Ấp Bắc (Mĩ Tho)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q30-b",
+          "answer": "Bình Giã (Bà Rịa)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q30-c",
+          "answer": "An Lão (Bình Định)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q30-d",
+          "answer": "Ba Gia (Quảng Ngãi)."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q30-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q31",
+      "order": 31,
+      "question": "Trong chiến lược “Chiến tranh đặc biệt” Mĩ thực hiện ở miền Nam Việt Nam (1961-1965), “ấp chiến lược” đóng vai trò là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q31-a",
+          "answer": "hậu cứ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q31-b",
+          "answer": "Quốc sách."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q31-c",
+          "answer": "chỗ dựa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q31-d",
+          "answer": "công cụ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q31-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q32",
+      "order": 32,
+      "question": "Thắng lợi nào của quân dân miền Nam đã làm dấy lên phong trào “Thi đua Ấp Bắc, giết giặc lập công”?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q32-a",
+          "answer": "Phong trào Đồng khởi."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q32-b",
+          "answer": "Chiến thắng Ấp Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q32-c",
+          "answer": "Chiến thắng Vạn Tường."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q32-d",
+          "answer": "Chiến thắng Bình Giã."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q32-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q33",
+      "order": 33,
+      "question": "Chiến lược “Chiến tranh đặc biệt” 1961-1965 của Mĩ thực hiện ở miền Nam Việt Nam ra đời sau thất bại của",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q33-a",
+          "answer": "chiến lược “Chiến tranh cục bộ”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q33-b",
+          "answer": "chiến lược “Việt Nam hóa chiến tranh”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q33-c",
+          "answer": "chiến tranh phá hoại miền Bắc lần thứ nhất."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q33-d",
+          "answer": "việc sử dụng chính quyền tay sai Ngô Đình Diệm."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q33-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q34",
+      "order": 34,
+      "question": "Chiến lược chiến tranh Mĩ thực hiện ở miền Nam Việt Nam trong những năm 1965-1968 là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q34-a",
+          "answer": "Chiến tranh đặc biệt."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q34-b",
+          "answer": "Chiến tranh cục bộ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q34-c",
+          "answer": "Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q34-d",
+          "answer": "Đông Dương hóa chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q34-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q35",
+      "order": 35,
+      "question": "Chiến lược Chiến tranh cục bộ của Mỹ được tiến hành",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q35-a",
+          "answer": "chủ yếu bằng quân đội Mỹ, kết hợp với quân đội các nước thuộc lực lượng Đồng minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q35-b",
+          "answer": "chủ yếu bằng quân đội Mỹ, kết hợp với quân đồng minh của Mỹ và quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q35-c",
+          "answer": "nhằm thay thế chiến lược Việt Nam hoá chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q35-d",
+          "answer": "sau khi Mỹ thất bại trong chiến tranh phá hoại miền Bắc."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q35-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q36",
+      "order": 36,
+      "question": "Lực lượng giữ vai trò quan trọng nhất trong chiến lược “Chiến tranh cục bộ” là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q36-a",
+          "answer": "quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q36-b",
+          "answer": "quân viễn chinh Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q36-c",
+          "answer": "quân viễn chinh Pháp."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q36-d",
+          "answer": "quân đội Âu Phi."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q36-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q37",
+      "order": 37,
+      "question": "Một trong những cuộc hành quân của Mĩ trong chiến lược “Chiến tranh cục bộ” (1965-1968) thực hiện ở miền Nam Việt Nam là đánh vào",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q37-a",
+          "answer": "Vạn Tường (Quảng Ngãi)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q37-b",
+          "answer": "An Lão (Bình Định)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q37-c",
+          "answer": "Ba Gia (Quảng Ngãi)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q37-d",
+          "answer": "Đồng Xoài (Bình Phước)."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q37-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q38",
+      "order": 38,
+      "question": "Lực lượng không ngừng tăng nhanh về số lượng trong chiến lược “Chiến tranh cục bộ” (1965-1968) của Mĩ thực hiện ở miền Nam Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q38-a",
+          "answer": "quân đội tay sai Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q38-b",
+          "answer": "cố vấn Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q38-c",
+          "answer": "quân đồng minh Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q38-d",
+          "answer": "Quân viễn chinh Mĩ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q38-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q39",
+      "order": 39,
+      "question": "Chiến lược quân sự mới Mĩ thực hiện trong chiến lược “Chiến tranh cục bộ” là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q39-a",
+          "answer": "trực thăng vận, thiết xa vận."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q39-b",
+          "answer": "dồn dân lập ấp chiến lược."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q39-c",
+          "answer": "chiến dịch tố cộng, diệt cộng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q39-d",
+          "answer": "hành quân “tìm diệt”."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q39-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q40",
+      "order": 40,
+      "question": "Thắng lợi nào của quân dân miền Nam mở đầu cao trào “Tìm Mĩ mà đánh, lùng ngụy mà diệt” trên khắp miền Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q40-a",
+          "answer": "Trận Ấp Bắc (Mĩ Tho)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q40-b",
+          "answer": "Trận Vạn Tường (Quảng Ngãi)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q40-c",
+          "answer": "Trận Bình Giã (Bà Rịa)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q40-d",
+          "answer": "Trận Ba Gia (Bình Định)."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q40-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q41",
+      "order": 41,
+      "question": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 của quân dân Việt Nam không tác động đến việc",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q41-a",
+          "answer": "Mĩ phải tuyên bố “Mĩ hóa” trở lại chiến tranh xâm lược Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q41-b",
+          "answer": "Mĩ chấp nhận đàm phán để bàn về chấm dứt chiến tranh Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q41-c",
+          "answer": "Mĩ bị lung lay ý chí xâm lược."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q41-d",
+          "answer": "Mĩ phải tuyên bố ngừng ném bom phá hoại miền Bắc."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q41-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q42",
+      "order": 42,
+      "question": "Mỹ chính thức tiến hành chiến tranh phá hoại miền Bắc lần thứ nhất trong khi đang thực hiện chiến lược chiến tranh nào ở miền Nam Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q42-a",
+          "answer": "Chiến tranh cục bộ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q42-b",
+          "answer": "Chiến tranh đơn phương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q42-c",
+          "answer": "Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q42-d",
+          "answer": "Chiến tranh đặc biệt."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q42-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q43",
+      "order": 43,
+      "question": "Trong cuộc chiến tranh phá hoại miền Bắc Việt Nam lần thứ nhất (1965-1968), Mĩ không nhằm thực hiện âm mưu",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q43-a",
+          "answer": "Cứu nguy cho chiến lược “Việt Nam hóa chiến tranh” đang thất bại ở miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q43-b",
+          "answer": "Ngăn chặn nguồn chi viện từ bên ngoài vào miền Bắc và từ miền Bắc vào miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q43-c",
+          "answer": "Uy hiếp tinh thần và làm lung lay ý chí chống Mỹ của nhân dân hai miền Bắc, Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q43-d",
+          "answer": "Phá tiềm lực kinh tế, quốc phòng và công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q43-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q44",
+      "order": 44,
+      "question": "Trong thời kì 1954-1975, thắng lợi nào của quân dân miền Nam Việt Nam buộc Mĩ phải tuyên bố “phi Mĩ hóa” chiến tranh xâm lược?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q44-a",
+          "answer": "Cuộc tiến công chiến lược 1972."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q44-b",
+          "answer": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q44-c",
+          "answer": "Trận “Điện Biên Phủ trên không” năm 1972."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q44-d",
+          "answer": "Cuộc Tổng tiến công và nổi dậy Xuân 1975."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q44-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q45",
+      "order": 45,
+      "question": "Nội dung nào sau đây không là ý nghĩa của cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân năm 1968?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q45-a",
+          "answer": "Làm lung lay ý chí xâm lược của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q45-b",
+          "answer": "Mĩ tuyên bố “phi Mĩ hóa” chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q45-c",
+          "answer": "Chấm dứt phá hoại Miền Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q45-d",
+          "answer": "Buộc Mĩ ký hiệp định Pari về chấm dứt chiến tranh ở Việt Nam."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q45-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q46",
+      "order": 46,
+      "question": "Nhận định nào sau đây đúng về chiến lược “Chiến tranh cục bộ” (1965-1968) của Mĩ ở miền Nam Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q46-a",
+          "answer": "Được tiến hành bằng những biện pháp thông minh nhất."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q46-b",
+          "answer": "Là thời kì chiến tranh ác liệt nhất ở Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q46-c",
+          "answer": "Là chiến lược khiến quân Mĩ bị tiêu diệt nhiều nhất."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q46-d",
+          "answer": "Là chiến lược được tiến hành trên phạm vi rộng nhất."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q46-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q47",
+      "order": 47,
+      "question": "Một trong những chiến thắng của quân dân miền Nam Việt Nam trong chiến đấu chống chiến lược Chiến tranh cục bộ (1965-1968) của Mĩ là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q47-a",
+          "answer": "Ấp Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q47-b",
+          "answer": "Vạn Tường."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q47-c",
+          "answer": "Đông Khê."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q47-d",
+          "answer": "Điện Biên Phủ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q47-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q48",
+      "order": 48,
+      "question": "Thắng lợi nào của quân dân miền Nam Việt Nam buộc Mĩ phải ngồi vào bàn đàm phán ngoại giao ở Pari?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q48-a",
+          "answer": "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân năm 1968."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q48-b",
+          "answer": "Đánh bại cuộc chiến tranh phá hoại miền Bắc lần thứ hai của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q48-c",
+          "answer": "Đánh bại chiến lược Chiến tranh đặc biệt của Mĩ (1961-1965)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q48-d",
+          "answer": "Đánh bại chiến lược Việt Nam hóa chiến tranh của Mĩ (1969-1973)."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q48-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q49",
+      "order": 49,
+      "question": "Điểm giống nhau giữa chiến lược Chiến tranh đặc biệt (1961-1965) và chiến lược Chiến tranh cục bộ (1965-1968) của Mĩ tiến hành ở miền Nam Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q49-a",
+          "answer": "biến miền Nam Việt Nam thành thuộc địa kiểu mới."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q49-b",
+          "answer": "mở các cuộc hành quân “tìm diệt” và “bình định”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q49-c",
+          "answer": "tiến hành bằng lực lượng quân Mĩ và quân đồng minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q49-d",
+          "answer": "tấn công quân giải phóng ở Vạn Tường (Quảng Ngãi)."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q49-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q50",
+      "order": 50,
+      "question": "Chiến lược chiến tranh Mĩ thực hiện ở miền Nam Việt Nam trong những năm 1969-1973 là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q50-a",
+          "answer": "Chiến tranh đặc biệt."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q50-b",
+          "answer": "Chiến tranh cục bộ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q50-c",
+          "answer": "Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q50-d",
+          "answer": "Đông Dương hóa chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q50-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q51",
+      "order": 51,
+      "question": "Vì sao Mĩ tiến hành chiến lược Việt Nam hóa chiến tranh (1969-1973) ở miền Nam Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q51-a",
+          "answer": "Thất bại trong chiến lược Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q51-b",
+          "answer": "Thất bại trong chiến lược Chiến tranh cục bộ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q51-c",
+          "answer": "Thất bại trong chiến lược Chiến tranh đơn phương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q51-d",
+          "answer": "Thất bại trong chiến lược Đông Dương hóa chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q51-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q52",
+      "order": 52,
+      "question": "Lực lượng giữ vai trò quan trọng trong chiến lược “Việt Nam hóa chiến tranh” của Mĩ ở miền Nam Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q52-a",
+          "answer": "quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q52-b",
+          "answer": "quân viễn chinh Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q52-c",
+          "answer": "quân đồng minh của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q52-d",
+          "answer": "không quân, hậu cần Mĩ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q52-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q53",
+      "order": 53,
+      "question": "Âm mưu cơ bản của chiến lược Việt Nam hóa chiến tranh (1969-1973) mà Mĩ tiến hành ở miền Nam Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q53-a",
+          "answer": "dùng người Việt đánh người Việt."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q53-b",
+          "answer": "tiêu diệt lực lượng chủ lực của ta."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q53-c",
+          "answer": "kết thúc nhanh chóng chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q53-d",
+          "answer": "lấy chiến tranh nuôi chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q53-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q54",
+      "order": 54,
+      "question": "Chiến lược Việt Nam hóa chiến tranh của Mỹ được tiến hành",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q54-a",
+          "answer": "chủ yếu bằng lực lượng quân đội Sài Gòn và quân đội Mỹ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q54-b",
+          "answer": "chủ yếu bằng lực lượng quân đội Sài Gòn và quân đội đồng minh của Mỹ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q54-c",
+          "answer": "chủ yếu bằng lực lượng quân đội Sài Gòn, do chính quyền Mỹ trực tiếp chỉ huy."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q54-d",
+          "answer": "chủ yếu bằng lực lượng quân đội Sài Gòn, có sự phối hợp với lực lượng của Mỹ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q54-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q55",
+      "order": 55,
+      "question": "Trong chiến lược “Việt Nam hóa chiến tranh” (1969-1973) ở Việt Nam, Mĩ đã dùng thủ đoạn nào để chia rẽ khối đoàn kết của ba nước Đông Dương?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q55-a",
+          "answer": "Mở những cuộc hành quân tìm diệt và bình định vào miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q55-b",
+          "answer": "Sử dụng quân đội Sài Gòn xâm lược Lào và Cam-pu-chia."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q55-c",
+          "answer": "Tăng cường quân Mĩ và quân Đồng minh đổ bộ vào miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q55-d",
+          "answer": "Mở rộng chiến tranh phá hoại ra toàn khu vực Đông Nam Á."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q55-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q56",
+      "order": 56,
+      "question": "Âm mưu của Mĩ khi thực hiện “Việt Nam hóa chiến tranh” ở miền Nam Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q56-a",
+          "answer": "tận dụng xương máu người Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q56-b",
+          "answer": "dùng người Đông Dương đánh người Đông Dương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q56-c",
+          "answer": "giành thắng lợi quyết định, buộc ta kí hiệp định có lợi cho Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q56-d",
+          "answer": "giành lại thế chủ động trên chiến trường, làm chiến tranh của ta tàn lụi dần."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q56-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q57",
+      "order": 57,
+      "question": "Nội dung nào sau đây là điểm giống nhau cơ bản giữa chiến lược “Chiến tranh cục bộ” (1965-1968) và chiến lược “Việt Nam hóa chiến tranh” (1969-1973) của Mĩ?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q57-a",
+          "answer": "Chiến tranh xâm lược thực dân kiểu mới, nằm trong chiến lược toàn cầu của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q57-b",
+          "answer": "Chiến tranh xâm lược thực dân kiểu mới, sử dụng quân đội Sài Gòn là chủ yếu."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q57-c",
+          "answer": "Chiến tranh xâm lược thực dân kiểu mới, sử dụng quân đội Mỹ là chủ yếu."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q57-d",
+          "answer": "Chiến tranh xâm lược thực dân kiểu mới, mở rộng chiến tranh ra toàn Đông Dương."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q57-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q58",
+      "order": 58,
+      "question": "Trong chiến lược “Việt Nam hóa chiến tranh” (1969-1973) ở Việt Nam, Mĩ đã dùng thủ đoạn ngoại giao nào để cô lập cuộc kháng chiến của nhân dân Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q58-a",
+          "answer": "dùng người Việt đánh người Việt."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q58-b",
+          "answer": "Sử dụng quân đội Sài Gòn xâm lược Lào và Cam-pu-chia."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q58-c",
+          "answer": "mở rộng chiến tranh phá hoại miền Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q58-d",
+          "answer": "thỏa hiệp với Trung Quốc, hòa hoãn với Liên Xô."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q58-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q59",
+      "order": 59,
+      "question": "Mĩ chính thức tiến hành chiến tranh phá hoại miền Bắc lần thứ hai (1972) trong khi đang thực hiện chiến lược chiến tranh nào ở miền Nam Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q59-a",
+          "answer": "Chiến tranh cục bộ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q59-b",
+          "answer": "Chiến tranh đơn phương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q59-c",
+          "answer": "Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q59-d",
+          "answer": "Chiến tranh đặc biệt."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q59-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q60",
+      "order": 60,
+      "question": "Nội dung nào sau đây phản ánh không đúng âm mưu của Mĩ khi tiến hành chiến tranh phá hoại miền Bắc Việt Nam lần 2, năm 1972?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q60-a",
+          "answer": "Phá công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q60-b",
+          "answer": "Ngăn chặn nguồn chi viện từ miền Nam ra miền Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q60-c",
+          "answer": "Lung lay quyết tâm chống Mĩ của nhân dân Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q60-d",
+          "answer": "Cứu nguy cho chiến lược Việt Nam hóa chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q60-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q61",
+      "order": 61,
+      "question": "Loại vũ khí tối tân nào đã được Mĩ sử dụng chủ yếu trong cuộc tập kích chiến lược đường không vào miền Bắc Việt Nam cuối năm 1972?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q61-a",
+          "answer": "Máy bay B52."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q61-b",
+          "answer": "Máy bay F111."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q61-c",
+          "answer": "Máy bay MIG-21."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q61-d",
+          "answer": "Máy bay MIG-19."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q61-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q62",
+      "order": 62,
+      "question": "Nhiệm vụ cơ bản của miền Bắc Việt Nam trong năm 1972 là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q62-a",
+          "answer": "Khôi phục kinh tế, hàn gắn vết thương chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q62-b",
+          "answer": "Chiến đấu chống chiến tranh phá hoại lần thứ hai."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q62-c",
+          "answer": "Tiếp tục xây dựng chủ nghĩa xã hội."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q62-d",
+          "answer": "Chiến đấu chống chiến tranh phá hoại và làm nghĩa vụ hậu phương."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q62-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q63",
+      "order": 63,
+      "question": "Trong cuộc chiến đấu chống chiến lược Việt Nam hóa chiến tranh (1969-1973), nhân dân Việt Nam đã giành được thắng lợi nào dưới đây về chính trị?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q63-a",
+          "answer": "Đánh bại cuộc tập kích chiến lược bằng máy bay B52 của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q63-b",
+          "answer": "Đẩy chính quyền Ngô Đình Diệm lâm vào thời kì khủng hoảng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q63-c",
+          "answer": "Thành lập được chính phủ cách mạng đại diện cho nhân dân."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q63-d",
+          "answer": "Bắt đầu xây dựng được tình đoàn kết giữa các nước Đông Dương."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q63-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q64",
+      "order": 64,
+      "question": "Tổ chức chính trị trực tiếp lãnh đạo cách mạng miền Nam Việt Nam từ năm 1969 là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q64-a",
+          "answer": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q64-b",
+          "answer": "Chính phủ Việt Nam Dân chủ Cộng hòa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q64-c",
+          "answer": "Chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q64-d",
+          "answer": "Chính phủ Cộng hòa miền Nam Việt Nam."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q64-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q65",
+      "order": 65,
+      "question": "Thắng lợi nào sau đây của 3 nước Đông Dương góp phần đánh bại âm mưu chia rẽ 3 nước Đông Dương của Mĩ trong thời kì 1954-1975?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q65-a",
+          "answer": "Ngày 6-6-1969, Chính phủ cách mạng lâm thời Cộng hòa miền Nam Việt Nam ra đời."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q65-b",
+          "answer": "Từ 24-25/4/1970, Hội nghị cấp cao ba nước Việt Nam-Lào-Cam-pu-chia."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q65-c",
+          "answer": "Cuộc chiến đấu của quân đội Việt Nam và Cam-pu-chia từ 30/4-30/6/1970."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q65-d",
+          "answer": "Cuộc chiến đấu của quân đội Việt Nam và Lào từ ngày 12/2-23/3/1970."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q65-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q66",
+      "order": 66,
+      "question": "Hướng tiến công chủ yếu của quân Giải phóng miền Nam Việt Nam trong năm 1972",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q66-a",
+          "answer": "Tây Nguyên."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q66-b",
+          "answer": "Đông Nam Bộ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q66-c",
+          "answer": "Liên khu V."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q66-d",
+          "answer": "Quảng Trị."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q66-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q67",
+      "order": 67,
+      "question": "Chọc thủng ba phòng tuyến mạnh nhất của quân đội Sài Gòn ở Quảng Trị, Tây Nguyên và Đông Nam Bộ là kết quả chiến đấu của Quân Giải phóng miền Nam trong",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q67-a",
+          "answer": "cuộc Tổng tiến công và nổi dậy Xuân 1975."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q67-b",
+          "answer": "cuộc Tổng tiến công chiến lược xuân-hè 1972."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q67-c",
+          "answer": "trận “Điện Biên Phủ trên không” cuối năm 1972."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q67-d",
+          "answer": "cuộc Tổng tiến công và nổi dậy năm 1968."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q67-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q68",
+      "order": 68,
+      "question": "Cuộc tiến công nào của quân dân miền Nam Việt Nam đã buộc Mĩ phải tuyên bố “Mĩ hóa” trở lại chiến tranh xâm lược?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q68-a",
+          "answer": "Tổng tiến công và nổi dậy Xuân Mậu Thân 1968."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q68-b",
+          "answer": "Cuộc phản công Lam Sơn 719 năm 1971."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q68-c",
+          "answer": "Tiến công chiến lược năm 1972."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q68-d",
+          "answer": "Điện Biên Phủ trên không năm 1972."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q68-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q69",
+      "order": 69,
+      "question": "Việc Mỹ tuyên bố “Mỹ hóa” chiến tranh xâm lược Việt Nam đánh dấu sự thất bại của chiến lược chiến tranh nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q69-a",
+          "answer": "Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q69-b",
+          "answer": "Chiến tranh đơn phương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q69-c",
+          "answer": "Chiến tranh đặc biệt."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q69-d",
+          "answer": "Chiến tranh cục bộ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q69-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q70",
+      "order": 70,
+      "question": "Chiến thắng của quân dân Việt Nam trong việc đập tan cuộc tập kích bằng máy bay B52 phá hoại miền Bắc là trận",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q70-a",
+          "answer": "Điện Biên Phủ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q70-b",
+          "answer": "“Điện Biên Phủ trên không”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q70-c",
+          "answer": "Bạch Đằng Giang."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q70-d",
+          "answer": "Chi Lăng-Xương Giang."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q70-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q71",
+      "order": 71,
+      "question": "Thành tích nào sau đây của quân dân miền Bắc đã tác động trực tiếp, buộc Mỹ phải kí Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam (1-1973)?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q71-a",
+          "answer": "Làm nên trận “Điện Biên Phủ trên không”, đánh bại cuộc tập kích 12 ngày đêm của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q71-b",
+          "answer": "Chi viện gần 22 vạn bộ đội cho tiền tuyến."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q71-c",
+          "answer": "Bắn cháy, bắn chìm 143 tàu chiến của Mỹ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q71-d",
+          "answer": "Bắn rơi hơn 3 000 máy bay của Mỹ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q71-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q72",
+      "order": 72,
+      "question": "Trong cuộc chiến tranh giải phóng dân tộc, bảo vệ Tổ quốc của nhân dân Việt Nam (1945-1975), điểm giống nhau cơ bản giữa chiến dịch Điện Biên Phủ năm 1954 với trận “Điện Biên Phủ trên không” năm 1972 là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q72-a",
+          "answer": "đều dẫn tới kí kết một hiệp định hòa bình."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q72-b",
+          "answer": "đều có chung kẻ thù chính là đế quốc Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q72-c",
+          "answer": "đều tiêu diệt được một bộ phận sinh lực Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q72-d",
+          "answer": "đều làm phá sản các kế hoạch, chiến lược chiến tranh của kẻ thù."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q72-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q73",
+      "order": 73,
+      "question": "Nội dung nào sau đây không thuộc Hiệp định Pari năm 1973 về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q73-a",
+          "answer": "Nhân dân miền Nam Việt Nam tự quyết định tương lai chính trị thông qua tổng tuyển cử tự do."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q73-b",
+          "answer": "Hoa Kì cam kết tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q73-c",
+          "answer": "Các bên tham chiến thực hiện cuộc tập kết, chuyển quân, chuyển giao khu vực."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q73-d",
+          "answer": "Hai bên trao trả tù binh và dân thường bị bắt."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q73-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q74",
+      "order": 74,
+      "question": "Nội dung nào sau đây là ý nghĩa của Hiệp định Pari năm 1973 về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q74-a",
+          "answer": "làm phá sản hoàn toàn chiến lược “Chiến tranh cục bộ” của Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q74-b",
+          "answer": "hoàn thành nhiệm vụ đánh cho “Mĩ cút”, đánh cho “Ngụy nhào”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q74-c",
+          "answer": "tạo thời cơ thuận lợi để nhân dân Việt Nam đánh cho “Ngụy nhào”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q74-d",
+          "answer": "kết thúc thắng lợi cuộc kháng chiến chống Mĩ cứu nước."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q74-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q75",
+      "order": 75,
+      "question": "Nội dung nào sau đây không phải là ý nghĩa của Hiệp định Pari năm 1973 về Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q75-a",
+          "answer": "Đó là thắng lợi của sự kết hợp đấu tranh trên ba mặt trận quân sự, chính trị, ngoại giao."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q75-b",
+          "answer": "Đó là kết quả cuộc đấu tranh kiên cường, bất khuất của quân dân hai miền Nam-Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q75-c",
+          "answer": "Là văn bản pháp lí quốc tế đầu tiên ghi nhận quyền dân tộc cơ bản của nhân dân Đông Dương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q75-d",
+          "answer": "Là thắng lợi quan trọng, tạo ra thế và lực thuận lợi để tiến lên giải phóng hoàn toàn miền Nam."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q75-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q76",
+      "order": 76,
+      "question": "Hiệp định Pari năm 1973 về Việt Nam đã mở ra bước ngoặt mới cho cuộc kháng chiến chống Mĩ, cứu nước vì",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q76-a",
+          "answer": "tạo ra sự thay đổi tương quan lực lượng ở miền Nam có lợi cho cách mạng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q76-b",
+          "answer": "quyết định để hai miền Nam Bắc tiến hành tổng tuyển cử thống nhất đất nước."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q76-c",
+          "answer": "đánh dấu mốc kết thúc cuộc kháng chiến chống Mĩ xâm lược của nhân dân ta."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q76-d",
+          "answer": "từ đây nhân dân miền Nam đã hoàn thành được nhiệm vụ dân tộc, dân chủ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q76-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q77",
+      "order": 77,
+      "question": "Nội dung nào sau đây tạo nên sự thay đổi căn bản trong so sánh lực lượng có lợi cho cách mạng miền Nam Việt Nam kể từ đầu năm 1973?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q77-a",
+          "answer": "Mĩ tuyên bố ngừng ném bom đánh phá hoàn toàn miền Bắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q77-b",
+          "answer": "Mĩ kí Hiệp định Pari và rút quân đội về nước."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q77-c",
+          "answer": "Mĩ kí Hiệp định Viêng Chăn lập lại hòa bình, hòa hợp dân tộc ở Lào."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q77-d",
+          "answer": "Vùng giải phóng của ta được mở rộng và lớn mạnh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q77-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q78",
+      "order": 78,
+      "question": "Mĩ và chính quyền Sài Gòn có thái độ, hành động gì sau khi kí kết Hiệp định Pari (1973) về chấm dứt chiến tranh lập lại hòa bình ở Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q78-a",
+          "answer": "Nghiêm túc thực thi hiệp định."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q78-b",
+          "answer": "Ngang nhiên phá hoại hiệp định."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q78-c",
+          "answer": "Yêu cầu đồng minh phủ nhận hiệp định."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q78-d",
+          "answer": "Kêu gọi cộng đồng quốc tế không thừa nhận hiệp định."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q78-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q79",
+      "order": 79,
+      "question": "Về thực chất, những hành động của Mĩ và chính quyền Sài Gòn sau Hiệp định Pari năm 1973 là tiếp tục thực hiện chiến lược chiến tranh nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q79-a",
+          "answer": "“Chiến tranh đặc biệt”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q79-b",
+          "answer": "“Chiến tranh cục bộ”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q79-c",
+          "answer": "“Việt Nam hóa chiến tranh”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q79-d",
+          "answer": "“Đông Dương hóa chiến tranh”."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q79-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q80",
+      "order": 80,
+      "question": "Sau Hiệp định Pari năm 1973, tương quan lực lượng trên chiến trường miền Nam Việt Nam có sự thay đổi như thế nào?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q80-a",
+          "answer": "Có lợi cho cuộc đấu tranh của nhân dân miền Nam vì Mĩ đã rút quân về nước, chỉ còn lại quân đội và chính quyền Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q80-b",
+          "answer": "Có lợi cho chính quyền Việt Nam Cộng hòa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q80-c",
+          "answer": "Tạo nên sự cân bằng trong so sánh tương quan lực lượng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q80-d",
+          "answer": "Kiềm chế sự phát triển của quân Giải phóng miền Nam."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q80-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q81",
+      "order": 81,
+      "question": "Nghị quyết 21 của Ban Chấp hành Trung ương Đảng (7-1973) đã xác định kẻ thù của nhân dân miền Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q81-a",
+          "answer": "Đế quốc Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q81-b",
+          "answer": "Đế quốc Mĩ và tập đoàn Nguyễn Văn Thiệu."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q81-c",
+          "answer": "Chính quyền Nguyễn Văn Thiệu."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q81-d",
+          "answer": "Chính quyền Ngô Đình Diệm."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q81-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q82",
+      "order": 82,
+      "question": "Hội nghị lần thứ 21 (7-1973) của Ban Chấp hành Trung ương Đảng chủ trương kiên quyết đấu tranh trên những mặt trận nào?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q82-a",
+          "answer": "Quân sự, chính trị, ngoại giao."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q82-b",
+          "answer": "Chính trị, ngoại giao."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q82-c",
+          "answer": "Quân sự, ngoại giao."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q82-d",
+          "answer": "Chính trị, quân sự."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q82-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q83",
+      "order": 83,
+      "question": "Điểm giống nhau cơ bản giữa Nghị quyết 15 (1-1959) và Nghị quyết 21 (7-1973) của Ban Chấp hành Trung ương Đảng Lao động Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q83-a",
+          "answer": "Xác định kẻ thù là Mĩ và tập đoàn Nguyễn Văn Thiệu."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q83-b",
+          "answer": "Khẳng định con đường bạo lực cách mạng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q83-c",
+          "answer": "Đấu tranh trên cả 3 mặt trận: chính trị-quân sự-ngoại giao."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q83-d",
+          "answer": "Kiên quyết nắm vững chiến lược tiến công."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q83-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q84",
+      "order": 84,
+      "question": "Sau khi kí Hiệp định Pari (năm 1973), chính quyền Sài Gòn mở những cuộc hành quân “bình định-lấn chiếm” vùng giải phóng. Vì thế, quân dân Việt Nam phải",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q84-a",
+          "answer": "tiếp tục con đường cách mạng bạo lực."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q84-b",
+          "answer": "ngừng đàm phán kết hợp với ngừng bắn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q84-c",
+          "answer": "chuyển sang thế giữ gìn lực lượng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q84-d",
+          "answer": "chuyển sang đấu tranh chính trị hòa bình."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q84-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q85",
+      "order": 85,
+      "question": "Thắng lợi vang dội của ta trong đợt hoạt động quân sự cuối năm 1974-đầu năm 1975 ở miền Nam là chiến thắng nào?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q85-a",
+          "answer": "Vạn Tường (Quảng Ngãi)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q85-b",
+          "answer": "Bình Giã (Bà Rịa)."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q85-c",
+          "answer": "Đường 14-Phước Long."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q85-d",
+          "answer": "“Điện Biên Phủ trên không”."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q85-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q86",
+      "order": 86,
+      "question": "Nội dung nào sau đây phản ánh đúng giá trị của chiến thắng Đường 14-Phước Long (cuối năm 1974-đầu năm 1975) đối với việc củng cố quyết tâm và hoàn thành kế hoạch giải phóng miền Nam của Đảng Lao động Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q86-a",
+          "answer": "Trận tập kích chiến lược."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q86-b",
+          "answer": "Trận trinh sát chiến lược."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q86-c",
+          "answer": "Trận nghi binh chiến lược."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q86-d",
+          "answer": "Trận mở màn chiến lược."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q86-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q87",
+      "order": 87,
+      "question": "Nội dung nào không phải là ý nghĩa của Chiến thắng Đường 14-Phước Long (6-1-1975)?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q87-a",
+          "answer": "khả năng Mĩ can thiệp trở lại bằng quân sự rất hạn chế."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q87-b",
+          "answer": "cho thấy sự lớn mạnh và khả năng thắng lớn của quân giải phóng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q87-c",
+          "answer": "cho thấy sự suy yếu và bất lực của quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q87-d",
+          "answer": "nhiệm vụ “đánh cho Mĩ cút” đã hoàn thành."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q87-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q88",
+      "order": 88,
+      "question": "Thái độ và hành động của Mĩ sau thất bại của quân đội Sài Gòn ở Đường 14-Phước Long (6/1/1975) là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q88-a",
+          "answer": "tăng viện trợ quân sự khẩn cấp cho chính quyền Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q88-b",
+          "answer": "tấn công quân sự và ngoại giao để đe dọa ta."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q88-c",
+          "answer": "phối hợp với chính quyền Sài Gòn đưa quân đánh chiếm lại."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q88-d",
+          "answer": "phản ứng yếu ớt, chủ yếu dùng áp lực đe dọa ta từ xa."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q88-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q89",
+      "order": 89,
+      "question": "Ý nghĩa quan trọng nhất của chiến thắng Phước Long (cuối năm 1974-đầu năm 1975) đối với cuộc kháng chiến chống Mĩ là gì?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q89-a",
+          "answer": "Làm lung lay ý chí chiến đấu của quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q89-b",
+          "answer": "Chứng tỏ sự lớn mạnh và khả năng thắng lớn của quân giải phóng, giúp Bộ Chính trị hoàn chỉnh kế hoạch giải phóng miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q89-c",
+          "answer": "Giáng đòn nặng nề vào chính quyền và quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q89-d",
+          "answer": "tạo tiền đề thuận lợi để hoàn thành sớm quyết tâm giải phóng hoàn toàn miền Nam."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q89-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q90",
+      "order": 90,
+      "question": "Cuối năm 1974 đầu năm 1975, Bộ Chính trị Trung ương Đảng Lao động Việt Nam đề ra kế hoạch",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q90-a",
+          "answer": "tổng tiến công giải phóng miền Nam trong năm 1976."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q90-b",
+          "answer": "giải phóng hoàn toàn miền Nam ngay trong năm 1975."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q90-c",
+          "answer": "giải phóng miền Nam trong 2 năm 1975-1976."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q90-d",
+          "answer": "tranh thủ thời cơ giải phóng miền Nam trong năm 1975."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q90-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q91",
+      "order": 91,
+      "question": "Nội dung nào thể hiện tính linh hoạt trong kế hoạch giải phóng miền Nam của Bộ Chính trị Trung ương Đảng?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q91-a",
+          "answer": "Giải phóng miền Nam trong 2 năm."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q91-b",
+          "answer": "Giải phóng miền Nam trước mùa mưa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q91-c",
+          "answer": "Nếu thời cơ đến vào đầu hoặc cuối 1975 thì lập tức giải phóng miền Nam trong năm 1975."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q91-d",
+          "answer": "Tranh thủ thời cơ đánh thắng nhanh để đỡ thiệt hại về người và của cho nhân dân."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q91-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q92",
+      "order": 92,
+      "question": "Cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 của quân dân Việt Nam lần lượt trải qua các chiến dịch nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q92-a",
+          "answer": "Tây Nguyên, Huế-Đà Nẵng, Hồ Chí Minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q92-b",
+          "answer": "Đường 14-Phước Long, Tây Nguyên."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q92-c",
+          "answer": "Huế-Đà Nẵng, Tây Nguyên, Hồ Chí Minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q92-d",
+          "answer": "Hồ Chí Minh, Tây Nguyên, Huế-Đà Nẵng."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q92-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q93",
+      "order": 93,
+      "question": "Chiến dịch nào đã mở màn cho Đại thắng mùa Xuân năm 1975?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q93-a",
+          "answer": "Tây Nguyên."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q93-b",
+          "answer": "Đường 14-Phước Long."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q93-c",
+          "answer": "Huế-Đà Nẵng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q93-d",
+          "answer": "Hồ Chí Minh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q93-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q94",
+      "order": 94,
+      "question": "Đâu không phải là lý do để Bộ Chính trị Trung ương Đảng Lao động Việt Nam quyết định chọn Tây Nguyên làm hướng tiến công chủ yếu trong năm 1975?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q94-a",
+          "answer": "Tây Nguyên có vị trí chiến lược quan trọng, cả ta và địch đều cố nắm giữ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q94-b",
+          "answer": "Cơ sở quần chúng của ta ở Tây Nguyên vững chắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q94-c",
+          "answer": "Do sự bố phòng sơ hở và mỏng của quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q94-d",
+          "answer": "Do Tây Nguyên là căn cứ quân sự lớn nhất và là điểm yếu nhất của quân đội Sài Gòn."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q94-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q95",
+      "order": 95,
+      "question": "Chiến dịch Tây Nguyên thắng lợi đã chuyển cuộc kháng chiến chống Mĩ, cứu nước của nhân dân Việt Nam sang giai đoạn mới:",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q95-a",
+          "answer": "Từ tiến công chiến lược ở Tây Nguyên sang tổng tiến công chiến lược trên toàn miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q95-b",
+          "answer": "từ thế giữ gìn lực lượng sang thế tiến công."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q95-c",
+          "answer": "từ thế phòng ngự bị động sang thế chủ động tiến công."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q95-d",
+          "answer": "từ thế chủ động tiến công sang thế phòng ngự bị động."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q95-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q96",
+      "order": 96,
+      "question": "Thủ phủ của chính quyền Sài Gòn đặt ở",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q96-a",
+          "answer": "Dinh Độc Lập."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q96-b",
+          "answer": "Điện Biên Phủ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q96-c",
+          "answer": "Cố đô Huế."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q96-d",
+          "answer": "Quảng Trị."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q96-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q97",
+      "order": 97,
+      "question": "Phương châm tác chiến của bộ đội Việt Nam trong chiến dịch Hồ Chí Minh (1975) là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q97-a",
+          "answer": "“Thần tốc, táo bạo, bất ngờ, chắc thắng”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q97-b",
+          "answer": "“Đánh chắc, tiến chắc”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q97-c",
+          "answer": "“Tích cực, chủ động, cơ động, linh hoạt”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q97-d",
+          "answer": "“Đánh điểm diệt viện”."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q97-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q98",
+      "order": 98,
+      "question": "Lúc 10h45 phút ngày 30-4-1975, diễn ra sự kiện cơ bản nào ở Sài Gòn?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q98-a",
+          "answer": "Dương Văn Minh kêu gọi “ngừng bắn để điều đình giao chính quyền”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q98-b",
+          "answer": "Xe tăng ta tiến vào Dinh Độc Lập, bắt sống toàn bộ nội các chính quyền Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q98-c",
+          "answer": "Lá cờ cách mạng tung bay trên phủ tổng thống ngụy."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q98-d",
+          "answer": "Chiến dịch Hồ Chí Minh toàn thắng."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q98-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q99",
+      "order": 99,
+      "question": "Lúc 11h30 phút ngày 30-4-1975, diễn ra sự kiện cơ bản nào ở Sài Gòn?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q99-a",
+          "answer": "Dương Văn Minh kêu gọi “ngừng bắn để điều đình giao chính quyền”."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q99-b",
+          "answer": "Xe tăng ta tiến vào Dinh Độc Lập, bắt sống toàn bộ nội các chính quyền Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q99-c",
+          "answer": "Lá cờ cách mạng tung bay trên nóc Dinh Độc Lập. Chiến dịch Hồ Chí Minh toàn thắng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q99-d",
+          "answer": "quân ta từ 5 hướng tiến đánh các cơ quan đầu não của địch ở Sài Gòn."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q99-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q100",
+      "order": 100,
+      "question": "Chiến dịch Hồ Chí Minh có ý nghĩa quyết định đối với thắng lợi của cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 vì",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q100-a",
+          "answer": "đánh bại hoàn toàn chiến dịch “tràn ngập lãnh thổ” của quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q100-b",
+          "answer": "đập tan đầu não và sào huyệt cuối cùng của chính quyền và quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q100-c",
+          "answer": "mở ra quá trình sụp đổ hoàn toàn của chính quyền và quân đội Sài Gòn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q100-d",
+          "answer": "làm cho chính quyền Sài Gòn đứng trước nguy cơ bị sụp đổ hoàn toàn."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q100-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q101",
+      "order": 101,
+      "question": "Nội dung nào sau đây phản ánh đúng điểm tương đồng giữa chiến dịch Điện Biên Phủ (1954) và chiến dịch Hồ Chí Minh (1975) ở Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q101-a",
+          "answer": "Là trận quyết chiến chiến lược, huy động đến mức cao nhất sức mạnh của toàn dân tộc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q101-b",
+          "answer": "Thực hiện phương châm lấy yếu đánh mạnh, lấy ít địch nhiều."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q101-c",
+          "answer": "Có sự kết hợp giữa tiến công và nổi dậy."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q101-d",
+          "answer": "Tấn công trực diện vào cơ quan đầu não của đối phương."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q101-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q102",
+      "order": 102,
+      "question": "Nét nổi bật về nghệ thuật chỉ đạo chiến tranh cách mạng của Đảng Lao động Việt Nam trong cuộc Tổng tiến công và nổi dậy Xuân 1975 là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q102-a",
+          "answer": "lựa chọn đúng địa bàn và chủ động tạo thời cơ tiến công."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q102-b",
+          "answer": "đi từ khởi nghĩa từng phần tiến lên chiến tranh cách mạng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q102-c",
+          "answer": "kết hợp tiến công và khởi nghĩa của lực lượng vũ trang."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q102-d",
+          "answer": "kết hợp đánh thắng nhanh và đánh chắc, tiến chắc."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q102-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q103",
+      "order": 103,
+      "question": "Nhân tố hàng đầu đảm bảo cho sự thắng lợi trong cuộc kháng chiến chống Mĩ, cứu nước của nhân dân Việt Nam (1954-1975)",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q103-a",
+          "answer": "hậu phương miền Bắc được xây dựng vững chắc."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q103-b",
+          "answer": "sự lãnh đạo tài tình, đúng đắn và sáng suốt của Đảng."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q103-c",
+          "answer": "sự giúp đỡ của Liên Xô và các nước xã hội chủ nghĩa."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q103-d",
+          "answer": "tinh thần đoàn kết của nhân dân ba nước Đông Dương."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q103-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q104",
+      "order": 104,
+      "question": "Nguyên nhân khách quan nào sau đây đưa đến thắng lợi của cuộc kháng chiến chống Mĩ cứu nước (1954-1975) ở Việt Nam?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q104-a",
+          "answer": "Sự lãnh đạo tài tình sáng suốt của Đảng đứng đầu là Chủ tịch Hồ Chí Minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q104-b",
+          "answer": "Truyền thống yêu nước đấu tranh chống giặc ngoại xâm của nhân dân Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q104-c",
+          "answer": "Sự ủng hộ của các lực lượng tiến bộ, hòa bình, dân chủ trên thế giới."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q104-d",
+          "answer": "Sức mạnh to lớn của khối đại đoàn kết toàn dân tộc."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q104-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q105",
+      "order": 105,
+      "question": "Ý nghĩa lớn nhất của cuộc kháng chiến chống Mĩ cứu nước của nhân dân Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q105-a",
+          "answer": "kết thúc hoàn toàn cuộc cách mạng dân tộc dân chủ nhân dân của ba nước Đông Dương."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q105-b",
+          "answer": "làm sụp đổ hoàn toàn hệ thống thuộc địa của chủ nghĩa thực dân cũ trên toàn thế giới."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q105-c",
+          "answer": "mở ra kỉ nguyên mới của lịch sử dân tộc-kỉ nguyên độc lập, thống nhất, đi lên CNXH."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q105-d",
+          "answer": "đánh dấu sự sụp đổ hoàn toàn của chủ nghĩa thực dân mới trên phạm vi toàn thế giới."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q105-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q106",
+      "order": 106,
+      "question": "Trong cuộc chiến tranh ở Việt Nam, Mỹ đã lần lượt thực hiện các chiến lược chiến tranh",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q106-a",
+          "answer": "cục bộ, đặc biệt, Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q106-b",
+          "answer": "đặc biệt, cục bộ, Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q106-c",
+          "answer": "đơn phương, cục bộ, Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q106-d",
+          "answer": "đơn phương, đặc biệt, Việt Nam hóa chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q106-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q107",
+      "order": 107,
+      "question": "Biện pháp cơ bản được Mĩ thực hiện xuyên suốt trong các chiến lược chiến tranh ở miền Nam Việt Nam (1961-1973) là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q107-a",
+          "answer": "tiến hành chiến tranh tổng lực."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q107-b",
+          "answer": "ra sức chiếm đất, giành dân."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q107-c",
+          "answer": "sử dụng quân đội đồng minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q107-d",
+          "answer": "sử dụng quân Mĩ làm nòng cốt."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q107-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q108",
+      "order": 108,
+      "question": "Điểm giống nhau về ý nghĩa giữa cuộc Tổng tiến công và nổi dậy Xuân 1975 và Chiến dịch Điện Biên Phủ năm 1954 ở Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q108-a",
+          "answer": "thắng lợi quân sự lớn nhất của ta trong một cuộc kháng chiến."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q108-b",
+          "answer": "trực tiếp đưa đến kết thúc thắng lợi một cuộc kháng chiến."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q108-c",
+          "answer": "sử dụng chiến thuật đánh nhanh, thắng nhanh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q108-d",
+          "answer": "buộc kẻ thù phải kí hiệp định chấm dứt chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q108-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q109",
+      "order": 109,
+      "question": "Cách kết thúc của cuộc kháng chiến chống Mĩ cứu nước (1954-1975) khác với cuộc kháng chiến chống Pháp (1946-1954) ở điểm nào?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q109-a",
+          "answer": "Kết thúc bằng một giải pháp hiệp định."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q109-b",
+          "answer": "Kết thúc bằng một thắng lợi quân sự quyết định."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q109-c",
+          "answer": "Kết hợp đấu tranh quân sự và ngoại giao."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q109-d",
+          "answer": "Kết thúc bằng một thắng lợi chính trị quyết định."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q109-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q110",
+      "order": 110,
+      "question": "Điểm khác biệt về nguyên nhân thắng lợi của cuộc kháng chiến chống Mĩ (1954-1975) so với cuộc kháng chiến chống Pháp (1946-1954) của nhân dân Việt Nam là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q110-a",
+          "answer": "sự lãnh đạo tài tình sáng suốt của Đảng đứng đầu là Chủ tịch Hồ Chí Minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q110-b",
+          "answer": "truyền thống yêu nước đấu tranh chống giặc ngoại xâm của nhân dân Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q110-c",
+          "answer": "sự ủng hộ của phong trào phản đối chiến tranh của nhân dân Mĩ tiến bộ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q110-d",
+          "answer": "sự ủng hộ của Liên Xô, Trung Quốc và các nước xã hội chủ nghĩa."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q110-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q111",
+      "order": 111,
+      "question": "Nội dung nào sau đây phản ánh không đúng thành tựu của miền Bắc trong cuộc kháng chiến chống Mỹ, cứu nước (1954-1975)?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q111-a",
+          "answer": "Cổ vũ tinh thần, chi viện sức người, sức của cho tiền tuyến miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q111-b",
+          "answer": "Xây dựng được bước đầu cơ sở vật chất, kĩ thuật cho chủ nghĩa xã hội."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q111-c",
+          "answer": "Trực tiếp tham gia chiến đấu chống chiến tranh phá hoại của Mỹ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q111-d",
+          "answer": "Trực tiếp đánh bại các chiến lược chiến tranh thực dân mới của Mỹ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q111-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q112",
+      "order": 112,
+      "question": "Trong thời kì chống Mỹ, cứu nước (1954-1975), miền Bắc thực hiện việc tiếp tế và chi viện thường xuyên cho cách mạng miền Nam chủ yếu qua tuyến đường nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q112-a",
+          "answer": "Đường hàng không."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q112-b",
+          "answer": "Đường Hồ Chí Minh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q112-c",
+          "answer": "Đường cao tốc Bắc-Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q112-d",
+          "answer": "Đường chuyển ngân."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q112-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q113",
+      "order": 113,
+      "question": "Cuộc kháng chiến chống Mỹ (1954-1975) của nhân dân Việt Nam kết thúc thắng lợi đã",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q113-a",
+          "answer": "đánh dấu sự sụp đổ hoàn toàn của chủ nghĩa thực dân mới."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q113-b",
+          "answer": "mở đầu quá trình sụp đổ của chủ nghĩa thực dân trên thế giới."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q113-c",
+          "answer": "cổ vũ phong trào vũ trang đấu tranh giành độc lập ở Đông Nam Á."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q113-d",
+          "answer": "thúc đẩy sự phát triển của phong trào đấu tranh vì hoà bình, dân chủ."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q113-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q114",
+      "order": 114,
+      "question": "Một trong những nét nổi bật về đường lối của Đảng Lao động Việt Nam trong cuộc kháng chiến chống Mỹ, cứu nước là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q114-a",
+          "answer": "tiến hành đồng thời cách mạng xã hội chủ nghĩa và cách mạng dân tộc dân chủ nhân dân."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q114-b",
+          "answer": "thực hiện cách mạng dân tộc dân chủ nhân dân ở miền Bắc và cách mạng giải phóng dân tộc ở miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q114-c",
+          "answer": "thực hiện cách mạng xã hội chủ nghĩa ở miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q114-d",
+          "answer": "tiến hành cách mạng chủ nghĩa và dân tộc chủ nghĩa."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q114-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q115",
+      "order": 115,
+      "question": "Trong kháng chiến chống Mỹ, cứu nước, hậu phương miền Bắc đã có vai trò nào sau đây?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q115-a",
+          "answer": "Tiền tuyến lớn, hậu phương lớn."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q115-b",
+          "answer": "Chi viện lập tức và đầy đủ mọi yêu cầu của miền Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q115-c",
+          "answer": "Đáp ứng kịp thời các yêu cầu của cuộc chiến đấu ở hai miền."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q115-d",
+          "answer": "Trực tiếp sản xuất và bảo đảm mọi nhu cầu vũ khí cho chiến trường."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q115-c",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q116",
+      "order": 116,
+      "question": "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam giành thắng lợi gắn liền với",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q116-a",
+          "answer": "tinh thần chiến đấu của nhân dân Đông Nam Á."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q116-b",
+          "answer": "sự ủng hộ, giúp đỡ to lớn của Trung Quốc, Liên Xô."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q116-c",
+          "answer": "sự ủng hộ, giúp đỡ to lớn của nhân dân các nước Đông Nam Á."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q116-d",
+          "answer": "sự phối hợp chiến đấu của quân đội các nước Đông Nam Á."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q116-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q117",
+      "order": 117,
+      "question": "Nghệ thuật quân sự nổi bật và xuyên suốt trong cuộc kháng chiến chống Mỹ, cứu nước là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q117-a",
+          "answer": "thực hiện vừa đánh, vừa đàm."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q117-b",
+          "answer": "tiến hành chiến tranh nhân dân."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q117-c",
+          "answer": "kết hợp quân sự với ngoại giao."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q117-d",
+          "answer": "chủ trương lấy ít địch nhiều."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q117-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q118",
+      "order": 118,
+      "question": "Trong cuộc chiến tranh ở Việt Nam, Mỹ đã lần lượt thực hiện các chiến lược chiến tranh là",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q118-a",
+          "answer": "cục bộ, đặc biệt, Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q118-b",
+          "answer": "đặc biệt, cục bộ, Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q118-c",
+          "answer": "đơn phương, cục bộ, Việt Nam hóa chiến tranh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q118-d",
+          "answer": "đơn phương, đặc biệt, Việt Nam hóa chiến tranh."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q118-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q119",
+      "order": 119,
+      "question": "Bài học kinh nghiệm nào sau đây từ cuộc kháng chiến chống Mỹ, cứu nước có thể tiếp tục vận dụng hiệu quả trong công cuộc xây dựng đất nước hiện nay?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q119-a",
+          "answer": "Kết hợp đấu tranh chính trị với bình vận, địch vận."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q119-b",
+          "answer": "Kết hợp sức mạnh dân tộc với sức mạnh thời đại."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q119-c",
+          "answer": "Kết hợp vừa đánh vừa đàm, vừa đàm vừa đánh."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q119-d",
+          "answer": "Kết hợp mặt trận chính diện và sau lưng địch."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q119-b",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q120",
+      "order": 120,
+      "question": "Cuộc kháng chiến chống Mỹ, cứu nước (1954-1975) của nhân dân Việt Nam thắng lợi là một “sự kiện có tầm quan trọng quốc tế to lớn và có tính thời đại sâu sắc” vì đã",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q120-a",
+          "answer": "Có tác động đến nội bộ nước Mĩ và thế giới."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q120-b",
+          "answer": "chấm dứt tình trạng đối đầu giữa hai hệ thống xã hội đối lập."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q120-c",
+          "answer": "làm giảm tình trạng căng thẳng trong quan hệ quốc tế."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q120-d",
+          "answer": "làm cho hệ thống tư bản chủ nghĩa không còn bao trùm thế giới."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q120-a",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    },
+    {
+      "id_question": "ls12_khang_chien_chong_my_121cau-q121",
+      "order": 121,
+      "question": "Trong thời kỳ 1954-1975, đâu là nguyên nhân trực tiếp làm cho Việt Nam trở thành nơi diễn ra “sự kiện có tầm quan trọng quốc tế to lớn và có tính thời đại sâu sắc”?",
+      "type_question": "four_choice",
+      "path_images": null,
+      "answers": [
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q121-a",
+          "answer": "Phe xã hội chủ nghĩa ủng hộ Việt Nam chống Mĩ."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q121-b",
+          "answer": "Ý chí thống nhất của dân tộc Việt Nam."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q121-c",
+          "answer": "Hiệp định Giơ-ne-vơ chia Việt Nam thành hai miền."
+        },
+        {
+          "id_answer": "ls12_khang_chien_chong_my_121cau-q121-d",
+          "answer": "Sự chi phối của cục diện thế giới hai cực, hai phe."
+        }
+      ],
+      "results": {
+        "explain": "",
+        "correct_answer": "ls12_khang_chien_chong_my_121cau-q121-d",
+        "true_answer": [],
+        "false_answer": [],
+        "short_answer": ""
+      }
+    }
+  ]
+}
